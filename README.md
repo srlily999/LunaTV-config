@@ -342,12 +342,12 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
   
 # API 健康报告（每日自动检测API状态）
 
-## API 状态（最近更新：2026-12-15 21:12 CST）
+## API 状态（最近更新：2026-12-16 15:54 CST）
 
 - 总 API 数量：168
-- 成功 API 数量：111
-- 失败 API 数量：57
-- 平均可用率：66.5%
+- 成功 API 数量：104
+- 失败 API 数量：64
+- 平均可用率：66.3%
 - 完美可用率（100%）：82 个
 - 高可用率（80%-99%）：26 个
 - 中等可用率（50%-79%）：6 个
@@ -444,41 +444,41 @@ console.log(`Request from: ${request.headers.get('cf-connecting-ip')}`)
 | ✅ | 🎬TV-iqiyi资源 | - | [Link](https://www.iqiyizyapi.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬TV-魔都影视 | [Link](https://www.moduzy.com) | [Link](https://www.moduzy.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬半日APP | [Link](http://103.217.190.91:19987) | [Link](http://103.217.190.91:19987/app/bn) | ❌ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🎬华谊APP | [Link](https://1851089669.cdn.123clouddisk.com) | [Link](https://1851089669.cdn.123clouddisk.com/1851089669/44107727) | 无结果 | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬小丑4K | [Link](https://4kxc.com) | [Link](https://4kxc.com) | ❌ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬指南4K | [Link](https://4kzn.cc) | [Link](https://4kzn.cc) | ❌ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬旺旺影视 | [Link](https://vip.wwgz.cn:5200) | [Link](https://vip.wwgz.cn:5200) | ❌ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬爱奇艺 | [Link](https://iqiyizyapi.com) | [Link](https://iqiyizyapi.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞AV-淫水机资源站 | [Link](https://www.xrbsp.com) | [Link](https://www.xrbsp.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞AV-玉兔-2 | [Link](https://yutuzy10.com) | [Link](https://yutuzy10.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞AV-香奶儿资源站 | [Link](https://www.gdlsp.com) | [Link](https://www.gdlsp.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞AV-黄色仓库 | [Link](https://hsckzy.vip) | [Link](https://hsckzy.vip/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞AV-黄色资源啊啊 | - | [Link](https://hsckzy888.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞奥斯卡 | [Link](https://aosikazy.com) | [Link](https://aosikazy.com/api.php/provide/vod) | ❌ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞玉兔资源 | [Link](https://apiyutu.com) | [Link](https://apiyutu.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞白嫖资源 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞美少女 | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞老色逼 | [Link](https://apilsbzy1.com) | [Link](https://apilsbzy1.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞黄AVZY | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ❌ | 🎬TV-魔爪资源 | [Link](https://mozhuazy.com) | [Link](https://mozhuazy.com/api.php/provide/vod) | ❌ | 27 | 3 | 90.0% | ✅✅✅✅✅✅❌ |
+| ❌ | 🎬华谊APP | [Link](https://1851089669.cdn.123clouddisk.com) | [Link](https://1851089669.cdn.123clouddisk.com/1851089669/44107727) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🔞AV-淫水机资源站 | [Link](https://www.xrbsp.com) | [Link](https://www.xrbsp.com/api/json.php) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🔞AV-香奶儿资源站 | [Link](https://www.gdlsp.com) | [Link](https://www.gdlsp.com/api/json.php) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🔞白嫖资源 | [Link](https://www.kxgav.com) | [Link](https://www.kxgav.com/api/json.php) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🔞美少女 | [Link](https://www.msnii.com) | [Link](https://www.msnii.com/api/json.php) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🔞黄AVZY | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ❌ | 28 | 2 | 93.3% | ✅✅✅✅✅✅❌ |
+| ❌ | 🎬TV-魔爪资源 | [Link](https://mozhuazy.com) | [Link](https://mozhuazy.com/api.php/provide/vod) | ❌ | 27 | 3 | 90.0% | ✅✅✅✅✅❌❌ |
 | ✅ | 🎬王子APP | [Link](https://app.95112475.xyz) | [Link](https://app.95112475.xyz) | ❌ | 27 | 3 | 90.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🔞黄色仓库 | hsckzy.xyz | [Link](https://hsckzy.xyz/api.php/provide/vod) | ✅ | 27 | 3 | 90.0% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬TV-非凡线路 | [Link](http://ffzy1.tv) | [Link](http://ffzy1.tv/api.php/provide/vod) | ✅ | 26 | 4 | 86.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 🎬非凡 | [Link](http://ffzy.tv) | [Link](http://ffzy.tv/api.php/provide/vod) | ✅ | 26 | 4 | 86.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 🎬快映4K | [Link](http://xsayang.fun) | [Link](http://xsayang.fun) | ❌ | 24 | 6 | 80.0% | ✅✅✅✅✅✅✅ |
-| ✅ | 🔞souavZY | [Link](https://api.souavzy.vip) | [Link](https://api.souavzy.vip/api.php/provide/vod) | ✅ | 23 | 7 | 76.7% | ✅❌❌✅✅✅✅ |
-| 🚨 | 🎬蜡笔4K | [Link](https://www.fmcf.fun) | [Link](https://www.fmcf.fun) | ❌ | 22 | 8 | 73.3% | ✅❌❌❌❌❌❌ |
-| 🚨 | 🔞91-精品- | [Link](https://91jpzyw.com) | [Link](https://91jpzyw.com/api.php/provide/vod) | ❌ | 18 | 12 | 60.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞AV-黑木耳 | [Link](https://json.heimuer.xyz) | [Link](https://json.heimuer.xyz/api.php/provide/vod) | ❌ | 18 | 12 | 60.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞AV-黑木耳点播 | [Link](https://json02.heimuer.xyz) | [Link](https://json02.heimuer.xyz/api.php/provide/vod) | ❌ | 18 | 12 | 60.0% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🔞souavZY | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 16 | 14 | 53.3% | ❌❌❌❌❌❌❌ |
-| ❌ | 🎬TV-华为吧资源 | - | [Link](https://huawei8.live/api.php/provide/vod) | ❌ | 12 | 18 | 40.0% | ✅✅✅✅✅✅❌ |
-| ✅ | 🎬蓝鹰APP | [Link](http://103.217.190.91:5566) | [Link](http://103.217.190.91:5566) | ❌ | 8 | 22 | 26.7% | ✅✅✅✅✅✅✅ |
-| 🚨 | 🎬闪电4K | [Link](http://shandian.blog) | [Link](http://shandian.blog) | ❌ | 8 | 22 | 26.7% | ❌❌❌❌❌❌❌ |
-| ✅ | 🔞细胞资源 | [Link](https://www.xxibaozyw.com) | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 8 | 22 | 26.7% | ✅✅✅✅✅✅✅ |
-| 🚨 | 🎬枫叶影视 | [Link](https://www.vip1949.com) | [Link](https://www.vip1949.com/) | ❌ | 2 | 28 | 6.7% | ❌❌❌❌❌❌❌ |
-| 🚨 | 🎬种子4K | [Link](https://sidhub.cc) | [Link](https://sidhub.cc) | ❌ | 2 | 28 | 6.7% | ❌❌❌❌❌❌❌ |
-| ✅ | 🔞香蕉资源 | [Link](https://www.xiangjiaozyw.com) | [Link](https://www.xiangjiaozyw.com/api.php/provide/vod) | ❌ | 1 | 29 | 3.3% | ❌❌❌❌❌❌✅ |
+| ❌ | 🎬快映4K | [Link](http://xsayang.fun) | [Link](http://xsayang.fun) | ❌ | 24 | 6 | 80.0% | ✅✅✅✅✅✅❌ |
+| ✅ | 🔞souavZY | [Link](https://api.souavzy.vip) | [Link](https://api.souavzy.vip/api.php/provide/vod) | ✅ | 23 | 7 | 76.7% | ❌❌✅✅✅✅✅ |
+| 🚨 | 🎬蜡笔4K | [Link](https://www.fmcf.fun) | [Link](https://www.fmcf.fun) | ❌ | 21 | 9 | 70.0% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞91-精品- | [Link](https://91jpzyw.com) | [Link](https://91jpzyw.com/api.php/provide/vod) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞AV-黑木耳 | [Link](https://json.heimuer.xyz) | [Link](https://json.heimuer.xyz/api.php/provide/vod) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞AV-黑木耳点播 | [Link](https://json02.heimuer.xyz) | [Link](https://json02.heimuer.xyz/api.php/provide/vod) | ❌ | 17 | 13 | 56.7% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🔞souavZY | [Link](https://api.souavzyw.net) | [Link](https://api.souavzyw.net/api.php/provide/vod) | ❌ | 15 | 15 | 50.0% | ❌❌❌❌❌❌❌ |
+| ❌ | 🎬TV-华为吧资源 | - | [Link](https://huawei8.live/api.php/provide/vod) | ❌ | 12 | 18 | 40.0% | ✅✅✅✅✅❌❌ |
+| ✅ | 🎬蓝鹰APP | [Link](http://103.217.190.91:5566) | [Link](http://103.217.190.91:5566) | ❌ | 9 | 21 | 30.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 🔞细胞资源 | [Link](https://www.xxibaozyw.com) | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 9 | 21 | 30.0% | ✅✅✅✅✅✅✅ |
+| 🚨 | 🎬闪电4K | [Link](http://shandian.blog) | [Link](http://shandian.blog) | ❌ | 7 | 23 | 23.3% | ❌❌❌❌❌❌❌ |
+| ✅ | 🔞香蕉资源 | [Link](https://www.xiangjiaozyw.com) | [Link](https://www.xiangjiaozyw.com/api.php/provide/vod) | ❌ | 2 | 28 | 6.7% | ❌❌❌❌❌✅✅ |
+| 🚨 | 🎬枫叶影视 | [Link](https://www.vip1949.com) | [Link](https://www.vip1949.com/) | ❌ | 1 | 29 | 3.3% | ❌❌❌❌❌❌❌ |
+| 🚨 | 🎬种子4K | [Link](https://sidhub.cc) | [Link](https://sidhub.cc) | ❌ | 1 | 29 | 3.3% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬TV-七七影视 | - | [Link](https://www.qiqidys.com/api.php/provide/vod/) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬TV-卧龙CC | - | [Link](https://collect.wolongzy.cc/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | 🎬TV-快播资源网站 | - | [Link](https://gayapi.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
